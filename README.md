@@ -49,7 +49,7 @@ Hozircha loyiha joylashtirmadim, tez orada qo‘shaman 🚀
 
 ### 🌐 Men bilan bog‘lanish
 <p align="center">
-  <a href="https://t.me/@Abbosxonov_Z"><img src="https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white" /></a>
+  <a href="https://t.me/Abbosxonov_Z"><img src="https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white" /></a>
   <a href="mailto:abbosxonovzohid@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
 <!--   <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" /></a> -->
 </p>
