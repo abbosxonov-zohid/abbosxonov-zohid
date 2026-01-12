@@ -3,7 +3,7 @@
   <img src="https://i.ibb.co/4m7H7fW/coding-banner.gif" alt="Coding Banner" width="100%" />
 </p>
 
-<h1 align="center">👋 Assalomu alaykum, Men Abbosxonov Zohid!</h1>
+<h1 align="center"> Assalomu alaykum, Men Abbosxonov Zohid!</h1>
 <h3 align="center">🚀 Dasturchi | 💻 Open Source ixlosmandi | 🌍 Texnologiya ishqibozi</h3>
 
 ---
