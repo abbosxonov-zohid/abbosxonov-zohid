@@ -42,8 +42,8 @@
 
 ---
 
-### 🚀 Ajoyib Loyihalarim
-Hozircha loyiha joylashtirmadim, tez orada qo‘shaman 🚀  
+### 🚀 Portfolio
+https://abbosxonov-zohid.github.io/Zohid-Abbosxonov/ 
 
 ---
 
